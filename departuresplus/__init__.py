@@ -3,7 +3,10 @@ from __main__ import *
 
 _RAW    = "https://raw.githubusercontent.com/jnbp/matrixbox-departures-plus/refs/heads/main/"
 _API    = "https://api.github.com/repos/jnbp/matrixbox-departures-plus/git/trees/main?recursive=1"
-_DIR    = "/departuresplus"
+# The folder this file was started from: "/departuresplus" until now, and wherever the
+# system keeps the app in the future (the system starts an app from inside its folder).
+try: _DIR = os.getcwd().rstrip("/") or "/departuresplus"
+except Exception: _DIR = "/departuresplus"
 _MARKER = _DIR + "/.installed"
 _PREFIX = "departuresplus/"
 
