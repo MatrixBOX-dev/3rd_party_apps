@@ -2,13 +2,6 @@ This is a curated collection of 3rd party apps for MatrixBOX.
 The apps are not associated with the official software.
 Be sure to review the code before installation.
 
-## How an app gets on this list
-
-Each app has a folder here with one small file, `__init__.py`. It only says
-where the app's real code is (`_RAW`, `_API`, `_PREFIX`); the board downloads
-the code from the author's own repository when someone installs the app. So
-the author decides what is installed, and can change it at any time.
-
 ## Rules for apps on this list
 
 An app must:
