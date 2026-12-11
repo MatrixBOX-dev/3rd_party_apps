@@ -26,4 +26,4 @@ An app should also follow the
 for the LED display and its web page. It uses its own name and logo, not the
 MatrixBOX logo.
 
-The MatrixBOX developers reserves the right to remove apps not conforming to the guidelines.
+The MatrixBOX developers reserve the right to remove apps not conforming to the guidelines.
