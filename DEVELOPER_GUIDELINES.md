@@ -15,14 +15,20 @@ An app should:
 5. **Have a version file** in its folder (`v0.1`, `v1.2`, ...) with a
    `"description"` and the changes of each version, so the Apps page can show
    them. If it needs a certain system version or shared fonts, it says so
-   there (`"system": "1.020"`, `"fonts": ["compact"]`).
-6. **Work on the board sizes it says it supports**, and say which those are
+   there (`"system": "1.020"`, `"fonts": ["compact"]`). The description is
+   one plain sentence about what the board shows: the MatrixBOX phone app
+   shows it under the app's name.
+6. **Have a `settings.json`** in its folder that lists every setting of its
+   web page, so the MatrixBOX phone app (iPhone and Android) can show them.
+   An app without settings has `{"sections": []}`. The format is in the
+   app design guide, section "settings.json".
+7. **Work on the board sizes it says it supports**, and say which those are
    in its description if it is not all of XS, X, XL and 2X.
-7. **Say what it sends and where**: any server it calls other than the
+8. **Say what it sends and where**: any server it calls other than the
    source of its data, and anything it stores about the user.
 
 An app should also follow the
-[app design guide](https://github.com/MatrixBOX-dev/matrixbox/blob/main/docs/app-design.md)
+[app design guide](https://github.com/MatrixBOX-dev/matrixbox-apps/blob/main/app-design.md)
 for the LED display and its web page. It uses its own name and logo, not the
 MatrixBOX logo.
 
