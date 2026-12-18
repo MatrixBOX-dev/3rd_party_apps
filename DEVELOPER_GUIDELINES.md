@@ -20,7 +20,9 @@ An app should:
    shows it under the app's name.
 6. **Have a `settings.json`** in its folder that lists every setting of its
    web page, so the MatrixBOX phone app (iPhone and Android) can show them.
-   An app without settings has `{"sections": []}`. The format is in the
+   An app without settings has
+   `{"file": "<app>_settings.json", "sections": []}` (the board needs a file
+   name; the file itself is never made). The format is in the
    app design guide, section "settings.json".
 7. **Work on the board sizes it says it supports**, and say which those are
    in its description if it is not all of XS, X, XL and 2X.
